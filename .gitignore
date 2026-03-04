@@ -1,0 +1,13 @@
+results/*.csv
+results/*.json
+__pycache__/
+*.pyc
+.env
+.venv/
+*.tmp
+
+# Compiled ARM template (generated from main.bicep)
+infra/main.json
+
+# Local editor settings
+.vscode/
